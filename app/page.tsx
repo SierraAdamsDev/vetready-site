@@ -129,7 +129,7 @@ export default function Home() {
               <img
                 src={`/screenshots/${index + 1}.png`}
                 alt={name}
-                className="aspect-[9/16] w-full rounded-[1.5rem] object-cover"
+                className="w-full rounded-[1.5rem]"
               />
             </div>
           ))}
