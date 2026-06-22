@@ -138,7 +138,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="rounded-[2rem] bg-[#17231D] p-8 text-white md:p-12">
-          <h2 className="text-3xl font-black">Private by design.</h2>
+          <h2 className="text-3xl font-black">Private By Design.</h2>
           <p className="mt-4 max-w-3xl leading-8 text-white/80">
             VetReady is built for pet health organization. Your pet profiles,
             logs, notes, reminders, and reports stay on your device unless you
