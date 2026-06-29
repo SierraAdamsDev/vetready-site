@@ -74,19 +74,18 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="flex flex-col items-center">
-                <a href="#" aria-label="App Store Coming Soon">
-                  <img
-                    src="/app-store-badge.svg"
-                    alt="Download on the App Store"
-                    className="h-12 w-auto opacity-90"
-                  />
-                </a>
-
-                <p className="mt-2 text-sm font-semibold text-white/80">
-                  Coming Soon
-                </p>
-              </div>
+              <a
+                href="https://apps.apple.com/us/app/vetready-log/id6783516361"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download VetReady on the App Store"
+              >
+                <img
+                  src="/app-store-badge.svg"
+                  alt="Download on the App Store"
+                  className="h-12 w-auto"
+                />
+              </a>
             </div>
           </div>
         </div>
@@ -180,7 +179,6 @@ export default function Home() {
             <a href="/privacy" className="font-semibold text-[#2F6B57]">
               Privacy Policy
             </a>
-
           </div>
         </div>
       </footer>
