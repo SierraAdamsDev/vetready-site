@@ -59,20 +59,18 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="mt-10 flex flex-wrap items-start gap-6">
-              <div className="flex flex-col items-center">
-                <a href="#" aria-label="Google Play Coming Soon">
-                  <img
-                    src="/google-play-badge.png"
-                    alt="Get it on Google Play"
-                    className="h-12 w-auto opacity-90"
-                  />
-                </a>
-
-                <p className="mt-2 text-sm font-semibold text-white/80">
-                  Coming Soon
-                </p>
-              </div>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.gritandflowlabs.vetready"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Get VetReady on Google Play"
+            >
+              <img
+                src="/google-play-badge.png"
+                alt="Get it on Google Play"
+                className="h-12 w-auto"
+              />
+            </a>
 
               <a
                 href="https://apps.apple.com/us/app/vetready-log/id6783516361"
